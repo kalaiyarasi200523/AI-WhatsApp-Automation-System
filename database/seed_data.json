@@ -1,0 +1,19 @@
+{
+  "database": "ai_whatsapp_automation",
+  "collections": [
+    "customers",
+    "calls",
+    "conversations",
+    "qualification_rules",
+    "whatsapp_enquiries",
+    "test_scenarios",
+    "system_settings"
+  ],
+  "default_qualification_rules": {
+    "min_budget_qualified": 25000,
+    "high_budget_threshold": 100000,
+    "currency": "INR",
+    "required_interest_levels": ["high", "medium"]
+  },
+  "scenario_count": 16
+}

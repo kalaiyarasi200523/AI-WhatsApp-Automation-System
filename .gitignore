@@ -1,0 +1,26 @@
+# Environments
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Media / Local Data
+backend/data/audio_samples/*.webm
+backend/data/audio_samples/*.wav
+*.log
+demo/*.webm
+frontend/*.tsbuildinfo
